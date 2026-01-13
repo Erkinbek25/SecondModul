@@ -1,0 +1,15 @@
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\bin\Debug\net8.0\Lesson_2_1.exe
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\bin\Debug\net8.0\Lesson_2_1.deps.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\bin\Debug\net8.0\Lesson_2_1.runtimeconfig.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\bin\Debug\net8.0\Lesson_2_1.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\bin\Debug\net8.0\Lesson_2_1.pdb
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\Lesson_2_1.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\Lesson_2_1.AssemblyInfoInputs.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\Lesson_2_1.AssemblyInfo.cs
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\Lesson_2_1.csproj.CoreCompileInputs.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\Lesson_2_1.sourcelink.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\Lesson_2_1.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\refint\Lesson_2_1.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\Lesson_2_1.pdb
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\Lesson_2_1.genruntimeconfig.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\Lesson_2_1\Lesson_2_1\obj\Debug\net8.0\ref\Lesson_2_1.dll

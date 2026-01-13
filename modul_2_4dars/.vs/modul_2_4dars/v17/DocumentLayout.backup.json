@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Program.cs",
+              "RelativeDocumentMoniker": "modul_2_4dars\\Program.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Program.cs",
+              "RelativeToolTip": "modul_2_4dars\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T09:28:51.286Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
