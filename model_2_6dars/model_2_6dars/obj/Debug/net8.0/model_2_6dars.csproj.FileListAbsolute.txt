@@ -1,0 +1,15 @@
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\bin\Debug\net8.0\model_2_6dars.exe
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\bin\Debug\net8.0\model_2_6dars.deps.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\bin\Debug\net8.0\model_2_6dars.runtimeconfig.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\bin\Debug\net8.0\model_2_6dars.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\bin\Debug\net8.0\model_2_6dars.pdb
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\model_2_6dars.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\model_2_6dars.AssemblyInfoInputs.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\model_2_6dars.AssemblyInfo.cs
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\model_2_6dars.csproj.CoreCompileInputs.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\model_2_6dars.sourcelink.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\model_2_6dars.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\refint\model_2_6dars.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\model_2_6dars.pdb
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\model_2_6dars.genruntimeconfig.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\model_2_6dars\model_2_6dars\obj\Debug\net8.0\ref\model_2_6dars.dll

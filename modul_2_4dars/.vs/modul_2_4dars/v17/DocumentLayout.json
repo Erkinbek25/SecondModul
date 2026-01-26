@@ -5,6 +5,34 @@
     {
       "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\models\\cars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\models\\cars.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\models\\vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\models\\vehicles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\models\\transport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\models\\transport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\models\\ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\models\\ship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\models\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\models\\aircraft.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\models\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\models\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_4dars\\modul_2_4dars\\models\\vessel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21731910-977F-4C1C-84CB-629884C9EE80}|modul_2_4dars\\modul_2_4dars.csproj|solutionrelative:modul_2_4dars\\models\\vessel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,11 +42,95 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Transport.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Transport.cs",
+              "RelativeDocumentMoniker": "modul_2_4dars\\Models\\Transport.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Transport.cs",
+              "RelativeToolTip": "modul_2_4dars\\Models\\Transport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:22:02.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Airplane.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Airplane.cs",
+              "RelativeDocumentMoniker": "modul_2_4dars\\Models\\Airplane.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Airplane.cs",
+              "RelativeToolTip": "modul_2_4dars\\Models\\Airplane.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:20:02.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ship.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Ship.cs",
+              "RelativeDocumentMoniker": "modul_2_4dars\\Models\\Ship.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Ship.cs",
+              "RelativeToolTip": "modul_2_4dars\\Models\\Ship.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:19:26.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cars.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Cars.cs",
+              "RelativeDocumentMoniker": "modul_2_4dars\\Models\\Cars.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Cars.cs",
+              "RelativeToolTip": "modul_2_4dars\\Models\\Cars.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:19:00.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Vessel.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Vessel.cs",
+              "RelativeDocumentMoniker": "modul_2_4dars\\Models\\Vessel.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Vessel.cs",
+              "RelativeToolTip": "modul_2_4dars\\Models\\Vessel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:18:37.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Aircraft.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Aircraft.cs",
+              "RelativeDocumentMoniker": "modul_2_4dars\\Models\\Aircraft.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Aircraft.cs",
+              "RelativeToolTip": "modul_2_4dars\\Models\\Aircraft.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:18:01.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vehicles.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Vehicles.cs",
+              "RelativeDocumentMoniker": "modul_2_4dars\\Models\\Vehicles.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Models\\Vehicles.cs",
+              "RelativeToolTip": "modul_2_4dars\\Models\\Vehicles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-13T12:15:48.189Z"
             },
             {
               "$type": "Document",
@@ -28,7 +140,7 @@
               "RelativeDocumentMoniker": "modul_2_4dars\\Program.cs",
               "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_4dars\\modul_2_4dars\\Program.cs",
               "RelativeToolTip": "modul_2_4dars\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-13T09:28:51.286Z",
               "EditorCaption": ""

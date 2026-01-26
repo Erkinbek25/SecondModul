@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("modul_2_4dars")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f399420b10be4d57ef3e38a2f39736fcc6c8424f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e545dc4f4d9b2589f89c26cf19a3a5d40dfed423")]
 [assembly: System.Reflection.AssemblyProductAttribute("modul_2_4dars")]
 [assembly: System.Reflection.AssemblyTitleAttribute("modul_2_4dars")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

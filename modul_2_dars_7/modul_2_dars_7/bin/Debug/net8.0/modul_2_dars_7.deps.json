@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "modul_2_dars_7/1.0.0": {
+        "runtime": {
+          "modul_2_dars_7.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "modul_2_dars_7/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,15 @@
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\bin\Debug\net8.0\modul_2_5_dars.exe
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\bin\Debug\net8.0\modul_2_5_dars.deps.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\bin\Debug\net8.0\modul_2_5_dars.runtimeconfig.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\bin\Debug\net8.0\modul_2_5_dars.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\bin\Debug\net8.0\modul_2_5_dars.pdb
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\modul_2_5_dars.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\modul_2_5_dars.AssemblyInfoInputs.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\modul_2_5_dars.AssemblyInfo.cs
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\modul_2_5_dars.csproj.CoreCompileInputs.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\modul_2_5_dars.sourcelink.json
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\modul_2_5_dars.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\refint\modul_2_5_dars.dll
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\modul_2_5_dars.pdb
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\modul_2_5_dars.genruntimeconfig.cache
+D:\MyCodes\DotNet\ModulOne\SecondModul\modul_2_5_dars\modul_2_5_dars\obj\Debug\net8.0\ref\modul_2_5_dars.dll

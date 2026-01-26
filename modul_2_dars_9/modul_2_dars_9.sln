@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "modul_2_dars_9", "modul_2_dars_9\modul_2_dars_9.csproj", "{ABDB22A1-CDDA-4B9B-B585-C65979FF8556}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ABDB22A1-CDDA-4B9B-B585-C65979FF8556}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABDB22A1-CDDA-4B9B-B585-C65979FF8556}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABDB22A1-CDDA-4B9B-B585-C65979FF8556}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABDB22A1-CDDA-4B9B-B585-C65979FF8556}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {91D6C8F5-5B8F-4024-8B31-4E3BA2A63AB2}
+	EndGlobalSection
+EndGlobal

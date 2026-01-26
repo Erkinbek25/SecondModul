@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_dars_8\\modul_2_dars_8\\iphoneservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|solutionrelative:modul_2_dars_8\\iphoneservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_dars_8\\modul_2_dars_8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|solutionrelative:modul_2_dars_8\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_dars_8\\modul_2_dars_8\\xiaomiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|solutionrelative:modul_2_dars_8\\xiaomiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_dars_8\\modul_2_dars_8\\samsungservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|solutionrelative:modul_2_dars_8\\samsungservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_dars_8\\modul_2_dars_8\\appleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|solutionrelative:modul_2_dars_8\\appleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|d:\\mycodes\\dotnet\\modulone\\secondmodul\\modul_2_dars_8\\modul_2_dars_8\\phoneservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A144798-0220-43DB-86F7-17010D403F6A}|modul_2_dars_8\\modul_2_dars_8.csproj|solutionrelative:modul_2_dars_8\\phoneservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XiaomiService.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\XiaomiService.cs",
+              "RelativeDocumentMoniker": "modul_2_dars_8\\XiaomiService.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\XiaomiService.cs",
+              "RelativeToolTip": "modul_2_dars_8\\XiaomiService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T07:19:26.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SamsungService.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\SamsungService.cs",
+              "RelativeDocumentMoniker": "modul_2_dars_8\\SamsungService.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\SamsungService.cs",
+              "RelativeToolTip": "modul_2_dars_8\\SamsungService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T07:18:43.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppleService.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\AppleService.cs",
+              "RelativeDocumentMoniker": "modul_2_dars_8\\AppleService.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\AppleService.cs",
+              "RelativeToolTip": "modul_2_dars_8\\AppleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T07:18:27.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IPhoneService.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\IPhoneService.cs",
+              "RelativeDocumentMoniker": "modul_2_dars_8\\IPhoneService.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\IPhoneService.cs",
+              "RelativeToolTip": "modul_2_dars_8\\IPhoneService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T07:18:00.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PhoneService.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\PhoneService.cs",
+              "RelativeDocumentMoniker": "modul_2_dars_8\\PhoneService.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\PhoneService.cs",
+              "RelativeToolTip": "modul_2_dars_8\\PhoneService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T07:17:29.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\Program.cs",
+              "RelativeDocumentMoniker": "modul_2_dars_8\\Program.cs",
+              "ToolTip": "D:\\MyCodes\\DotNet\\ModulOne\\SecondModul\\modul_2_dars_8\\modul_2_dars_8\\Program.cs",
+              "RelativeToolTip": "modul_2_dars_8\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-24T06:17:37.293Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
